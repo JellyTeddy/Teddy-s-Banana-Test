@@ -1,0 +1,5 @@
+{
+  "name": "Teddy's Banana Test Cases",
+  "description": "An application to generate checklists, unit test cases, or integration test cases in .xlsx format from a provided planning document (PPT content). This helps QA teams streamline their testing process.",
+  "requestFramePermissions": []
+}
