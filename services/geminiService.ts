@@ -8,8 +8,6 @@ const getSystemInstruction = (type: TestCaseType): string => {
   switch (type) {
     case TestCaseType.CHECKLIST:
       return `${commonInstruction} Generate a high-level checklist. The 'testProcedure' and 'expectedResult' should be simple and easy to verify, often as a single step or a question. Focus on feature presence and basic functionality.`;
-    case TestCaseType.UNIT:
-      return `${commonInstruction} Generate detailed unit test cases. Focus on testing individual components, functions, or methods in isolation. 'testProcedure' should describe specific function calls with parameters, and 'expectedResult' should describe the return value or state change.`;
     case TestCaseType.INTEGRATION:
       return `${commonInstruction} Generate detailed integration test cases. Focus on the interaction and data flow between different modules, components, or services. 'testProcedure' should describe a sequence of actions that spans multiple components, and 'expectedResult' should describe the final outcome of the entire sequence.`;
   }

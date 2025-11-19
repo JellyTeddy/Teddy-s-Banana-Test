@@ -1,7 +1,6 @@
 
 export enum TestCaseType {
   CHECKLIST = 'CHECKLIST',
-  UNIT = 'UNIT',
   INTEGRATION = 'INTEGRATION',
 }
 
